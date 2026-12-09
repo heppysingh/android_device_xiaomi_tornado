@@ -2,7 +2,9 @@ name: Build TWRP
 
 on:
   workflow_dispatch:
-
+  push:
+    branches:
+      - mainline
 jobs:
   build:
     runs-on: ubuntu-latest
